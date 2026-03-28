@@ -1,0 +1,21 @@
+C:\Users\Home\OneDrive\Escritorio\Trabajos U\Calculadora_MVC\Calculadora_MVC\bin\Debug\Calculadora_MVC.exe.config
+C:\Users\Home\OneDrive\Escritorio\Trabajos U\Calculadora_MVC\Calculadora_MVC\bin\Debug\Calculadora_MVC.exe
+C:\Users\Home\OneDrive\Escritorio\Trabajos U\Calculadora_MVC\Calculadora_MVC\bin\Debug\Calculadora_MVC.pdb
+C:\Users\Home\OneDrive\Escritorio\Trabajos U\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.csproj.AssemblyReference.cache
+C:\Users\Home\OneDrive\Escritorio\Trabajos U\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.Form1.resources
+C:\Users\Home\OneDrive\Escritorio\Trabajos U\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.Properties.Resources.resources
+C:\Users\Home\OneDrive\Escritorio\Trabajos U\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.csproj.GenerateResource.cache
+C:\Users\Home\OneDrive\Escritorio\Trabajos U\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.csproj.CoreCompileInputs.cache
+C:\Users\Home\OneDrive\Escritorio\Trabajos U\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.exe
+C:\Users\Home\OneDrive\Escritorio\Trabajos U\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.pdb
+C:\Users\Home\OneDrive\Escritorio\Trabajos U\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.exe.config
+C:\Users\Romba\Desktop\Calculadora_MVC\Calculadora_MVC\bin\Debug\Calculadora_MVC.exe.config
+C:\Users\Romba\Desktop\Calculadora_MVC\Calculadora_MVC\bin\Debug\Calculadora_MVC.exe
+C:\Users\Romba\Desktop\Calculadora_MVC\Calculadora_MVC\bin\Debug\Calculadora_MVC.pdb
+C:\Users\Romba\Desktop\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.csproj.AssemblyReference.cache
+C:\Users\Romba\Desktop\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.Form1.resources
+C:\Users\Romba\Desktop\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.Properties.Resources.resources
+C:\Users\Romba\Desktop\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.csproj.GenerateResource.cache
+C:\Users\Romba\Desktop\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.csproj.CoreCompileInputs.cache
+C:\Users\Romba\Desktop\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.exe
+C:\Users\Romba\Desktop\Calculadora_MVC\Calculadora_MVC\obj\Debug\Calculadora_MVC.pdb
